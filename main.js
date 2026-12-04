@@ -15,3 +15,4 @@ for (const item of items) {
   li.textContent = `${item.name} - ${status}`
   list.appendChild(li)
 }
+
